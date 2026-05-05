@@ -9,7 +9,6 @@ public class PaaFyldFad {
     private Destillering destillering;
 
     public PaaFyldFad(LocalDate dato, double maengde, String type, Fad fad, Destillering destillering) {
-        this.dato = dato;
         this.maengde = maengde;
         this.type = type;
         this.fad = fad;
