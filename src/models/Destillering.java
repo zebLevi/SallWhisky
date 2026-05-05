@@ -45,6 +45,10 @@ public class Destillering {
         return false;
     }
 
+    public void setMaengdeVaeske(double maengdeVaeske) {
+        this.maengdeVaeske = maengdeVaeske;
+    }
+
     public String getNewMakeNr() {
         return newMakeID;
     }

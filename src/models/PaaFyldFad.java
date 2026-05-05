@@ -1,20 +1,35 @@
 package models;
 
-import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class PaaFyldFad {
     private double maengde;
     private String type;
     private Fad fad;
-    private Destillering destillering;
+    private ArrayList<Destillering> destilleringer;
+    private String medarbejderInitialer;
 
-    public PaaFyldFad(LocalDate dato, double maengde, String type, Fad fad, Destillering destillering) {
+    public PaaFyldFad(double maengde, String type, Fad fad, ArrayList<Destillering> destilleringer) {
         this.maengde = maengde;
         this.type = type;
         this.fad = fad;
-        this.destillering = destillering;
+        this.destilleringer = destilleringer;
     }
 
+    public void paaFyld(int maengde, String medarbejderInitialer) {
+        this.medarbejderInitialer = medarbejderInitialer;
+        double del = maengde/destilleringer.size();
+        while (fad.getStoerrelse()>fad.getAktuelmaengdeVaeske()&&!fad.erFuld()){
+            for (Destillering d : destilleringer ) {
+                d.setMaengdeVaeske(d.getVaeske()-del);
+                fad.
+            }
+        }
+    }
+
+    public ArrayList<Destillering> getDestilleringer() {
+        return destilleringer;
+    }
 
 
     public double getMaengde() {
@@ -27,10 +42,6 @@ public class PaaFyldFad {
 
     public Fad getFad() {
         return fad;
-    }
-
-    public Destillering getDestillering() {
-        return destillering;
     }
 
 
