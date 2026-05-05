@@ -3,43 +3,40 @@ package models;
 import java.util.ArrayList;
 
 public class Fad {
-    private int stoerrelse;
+    private double stoerrelse;
     private String tidligereIndhold;
     private String leverandoer;
     private String ID;
-    private double maengdeVaeske;
+    private double aktuelmaengdeVaeske;
 
-    public Fad(double maengdeVaeske, String ID, String leverandoer, String tidligereIndhold, int stoerrelse) {
-        this.maengdeVaeske = maengdeVaeske;
+    public Fad(double aktuelmaengdeVaeske, String ID, String leverandoer, String tidligereIndhold, double stoerrelse) {
+        this.aktuelmaengdeVaeske = aktuelmaengdeVaeske;
         this.ID = ID;
         this.leverandoer = leverandoer;
         this.tidligereIndhold = tidligereIndhold;
         this.stoerrelse = stoerrelse;
     }
 
-    public String getType(){
 
+    public ArrayList getHistorie() {
+        return null;
     }
 
-    public ArrayList getHistorie(){
-
-    }
-
-    public boolean gyldigStoerrelse(){
-        if (stoerrelse > 0){
+    public boolean gyldigStoerrelse() {
+        if (stoerrelse > 0) {
             return true;
         }
         return false;
     }
 
-    public boolean erFuld(){
-        if (stoerrelse == maengdeVaeske){
+    public boolean erFuld() {
+        if (stoerrelse == aktuelmaengdeVaeske) {
             return true;
         }
         return false;
     }
 
-    public int getStoerrelse() {
+    public double getStoerrelse() {
         return stoerrelse;
     }
 
@@ -55,7 +52,8 @@ public class Fad {
         return ID;
     }
 
-    public double getMaengdeVaeske() {
-        return maengdeVaeske;
+    public double getAktuelmaengdeVaeske() {
+        return aktuelmaengdeVaeske;
     }
+
 }
