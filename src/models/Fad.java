@@ -17,13 +17,6 @@ public class Fad {
         this.stoerrelse = stoerrelse;
     }
 
-    public String getType(){
-
-    }
-
-    public ArrayList getHistorie(){
-
-    }
 
     public boolean gyldigStoerrelse(){
         if (stoerrelse > 0){
@@ -58,4 +51,5 @@ public class Fad {
     public double getMaengdeVaeske() {
         return maengdeVaeske;
     }
+
 }

@@ -16,6 +16,7 @@ public class PaaFyldFad {
     }
 
 
+
     public double getMaengde() {
         return maengde;
     }
@@ -31,6 +32,7 @@ public class PaaFyldFad {
     public Destillering getDestillering() {
         return destillering;
     }
+
 
 
 }
