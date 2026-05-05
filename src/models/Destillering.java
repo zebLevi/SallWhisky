@@ -3,7 +3,7 @@ package models;
 import java.time.LocalDate;
 
 public class Destillering {
-    private String newMakeNr;
+    private String newMakeID;
     private LocalDate startDato;
     private LocalDate slutDato;
     private double maengdeVaeske;
@@ -11,9 +11,10 @@ public class Destillering {
     private String maltbatch;
     private String kornsort;
     private String destilleri;
+    private String rygMatr;
 
-    public Destillering(String newMakeNr, LocalDate startDato, LocalDate slutDato, double maengdeVaeske, double alkoholprocent, String maltbatch, String kornsort, String destilleri) {
-        this.newMakeNr = newMakeNr;
+    public Destillering(String newMakeID, LocalDate startDato, LocalDate slutDato, double maengdeVaeske, double alkoholprocent, String maltbatch, String kornsort, String destilleri) {
+        this.newMakeID = newMakeID;
         this.startDato = startDato;
         this.slutDato = slutDato;
         this.maengdeVaeske = maengdeVaeske;
@@ -45,7 +46,7 @@ public class Destillering {
     }
 
     public String getNewMakeNr() {
-        return newMakeNr;
+        return newMakeID;
     }
 
     public LocalDate getStartDato() {

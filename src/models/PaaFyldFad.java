@@ -3,7 +3,6 @@ package models;
 import java.time.LocalDate;
 
 public class PaaFyldFad {
-    private LocalDate dato;
     private double maengde;
     private String type;
     private Fad fad;
@@ -17,9 +16,6 @@ public class PaaFyldFad {
         this.destillering = destillering;
     }
 
-    public LocalDate getDato() {
-        return dato;
-    }
 
     public double getMaengde() {
         return maengde;
