@@ -18,8 +18,12 @@ public class PaaFyldFad {
 
     public void paaFyld(int maengde, String medarbejderInitialer) {
         this.medarbejderInitialer = medarbejderInitialer;
+        double del = maengde/destilleringer.size();
         while (fad.getStoerrelse()>fad.getAktuelmaengdeVaeske()&&!fad.erFuld()){
-
+            for (Destillering d : destilleringer ) {
+                d.setMaengdeVaeske(d.getVaeske()-del);
+                fad.
+            }
         }
     }
 
