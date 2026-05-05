@@ -3,6 +3,7 @@ package models;
 import java.util.ArrayList;
 
 public class PaaFyldFad {
+   /*
     private double maengde;
     private String type;
     private Fad fad;
@@ -44,6 +45,6 @@ public class PaaFyldFad {
         return fad;
     }
 
-
+*/
 
 }

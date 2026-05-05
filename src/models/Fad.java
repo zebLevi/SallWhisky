@@ -1,16 +1,14 @@
 package models;
 
-import java.util.ArrayList;
-
 public class Fad {
     private int stoerrelse;
     private String tidligereIndhold;
     private String leverandoer;
     private String ID;
-    private double maengdeVaeske;
+    private double aktuelMaengdeVaeske;
 
-    public Fad(double maengdeVaeske, String ID, String leverandoer, String tidligereIndhold, int stoerrelse) {
-        this.maengdeVaeske = maengdeVaeske;
+    public Fad(double akteulMaengdeVaeske, String ID, String leverandoer, String tidligereIndhold, int stoerrelse) {
+        this.aktuelMaengdeVaeske = akteulMaengdeVaeske;
         this.ID = ID;
         this.leverandoer = leverandoer;
         this.tidligereIndhold = tidligereIndhold;
@@ -25,8 +23,8 @@ public class Fad {
         return false;
     }
 
-    public boolean erFuld(){
-        if (stoerrelse == maengdeVaeske){
+    public boolean isFuld(){
+        if (stoerrelse == aktuelMaengdeVaeske){
             return true;
         }
         return false;
@@ -48,8 +46,8 @@ public class Fad {
         return ID;
     }
 
-    public double getMaengdeVaeske() {
-        return maengdeVaeske;
+    public double getAktuelMaengdeVaeske() {
+        return aktuelMaengdeVaeske;
     }
 
 }

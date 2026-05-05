@@ -3,8 +3,6 @@ package models;
 import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;
 
-import java.time.LocalDate;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 class FadTest {
@@ -12,30 +10,30 @@ class FadTest {
     @Test
     @Order(1)
 
-    public void test_erFuld_under(){
+    public void test_isFuld_under(){
         //Arrange
         Fad fad = new Fad(120,"12A","Tonelería Juan Pino","Bourbon",200);
 
         //act && assert
-        assertFalse(fad.erFuld());
+        assertFalse(fad.isFuld());
     }
 
     @Test
-    public void test_erFuld_lig(){
+    public void test_isFuld_lig(){
         //Arrange
         Fad fad = new Fad(120,"12A","Tonelería Juan Pino","Bourbon",120);
 
         //act && assert
-        assertTrue(fad.erFuld());
+        assertTrue(fad.isFuld());
     }
 
     @Test
-    public void test_erFuld_over(){
+    public void test_isFuld_over(){
         //Arrange
         Fad fad = new Fad(200,"12A","Tonelería Juan Pino","Bourbon",120);
 
         //act && assert
-        assertFalse(fad.erFuld());
+        assertFalse(fad.isFuld());
     }
 
     @Test

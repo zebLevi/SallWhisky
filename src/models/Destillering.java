@@ -14,16 +14,12 @@ public class Destillering {
     private String rygMatr;
 
     public Destillering(String newMakeID, LocalDate startDato, LocalDate slutDato, double maengdeVaeske, double alkoholprocent, String maltbatch, String kornsort, String destilleri) {
-        this.newMakeID = newMakeID;
         this.startDato = startDato;
         this.slutDato = slutDato;
         this.maengdeVaeske = maengdeVaeske;
-        this.alkoholprocent = alkoholprocent;
         this.maltbatch = maltbatch;
         this.kornsort = kornsort;
-        this.destilleri = destilleri;
     }
-
     public boolean gyldigDato(){
         if (startDato.isBefore(slutDato)){
             return true;
